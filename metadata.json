@@ -1,0 +1,6 @@
+{
+  "name": "SwiftFix Local",
+  "description": "On-Demand Home Dispatch — book vetted neighborhood pros, track live arrival times, chat directly with your technician, and manage payments in one place.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
